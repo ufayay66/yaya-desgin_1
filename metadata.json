@@ -1,0 +1,6 @@
+{
+  "name": "Yaya Design",
+  "description": "Independent visual systems, interactive WebGL, and spatial brand direction by Yaya Design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
